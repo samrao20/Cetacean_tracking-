@@ -1,5 +1,19 @@
 [
   {
+    "id": "xaea4b18d068e5cacd2ee",
+    "species": "cuviers-beaked-whale",
+    "speciesCommon": "Cuvier's Beaked Whale",
+    "speciesScientific": "Ziphius cavirostris",
+    "date": "2026-12-02T07:00:00Z",
+    "lat": -0.289722,
+    "lng": 73.438889,
+    "atoll": "Fuvahmulah Atoll",
+    "observer": "Sarah Franke",
+    "groupSize": 1,
+    "behaviour": null,
+    "photoUrl": null
+  },
+  {
     "id": "xcba296853d70fe1f81c4",
     "species": "bottlenose-dolphin",
     "speciesCommon": "Bottlenose Dolphin",
