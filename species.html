@@ -30,10 +30,20 @@
   font-size: 0.58rem;
   font-weight: 600;
 }
+.iucn-scale__cell--NE { background: #b7c0c8; color: #0b1f33; }
+.iucn-scale__cell--DD { background: #d7dde2; color: #0b1f33; }
+.iucn-scale__cell--LC { background: #4caf50; color: #fff; }
+.iucn-scale__cell--NT { background: #c8d938; color: #0b1f33; }
+.iucn-scale__cell--VU { background: #f0ad32; color: #0b1f33; }
+.iucn-scale__cell--EN { background: #e85d3f; color: #fff; }
+.iucn-scale__cell--CR { background: #bd2d3a; color: #fff; }
+.iucn-scale__cell--EW { background: #873e66; color: #fff; }
+.iucn-scale__cell--EX { background: #4b2638; color: #fff; }
 .iucn-scale__cell.is-current {
-  background: #c62828;
-  color: #fff;
-  box-shadow: 0 0 0 1px #9f1d1d;
+  position: relative;
+  z-index: 1;
+  outline: 2px solid #c62828;
+  outline-offset: 1px;
 }
 .iucn-scale-key {
   display: grid;
@@ -319,7 +329,7 @@
 function buildIucnScale(sp, includeLegend = false) {
   const current = iucnCategory(sp);
   const cells = IUCN_CATEGORIES.map(category => `
-    <span class="iucn-scale__cell${category.code === current.code ? ' is-current' : ''}"
+    <span class="iucn-scale__cell iucn-scale__cell--${category.code}${category.code === current.code ? ' is-current' : ''}"
       title="${category.code} — ${category.label}" aria-hidden="true">${category.code}</span>
   `).join('');
   const legend = includeLegend ? `
