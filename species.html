@@ -13,16 +13,49 @@
   <link rel="stylesheet" href="assets/koamas.css" />
   <script src="assets/koamas.js" defer></script>
   <style>
-    /* Page-unique styles only — shared system lives in assets/koamas.css */
-
-    /* ── IUCN status badge colours ── */
-    .iucn-LC { background: #2d6a4f; color: #fff; }
-    .iucn-NT { background: #8b6914; color: #fff; }
-    .iucn-VU { background: #c45c10; color: #fff; }
-    .iucn-EN { background: #b91c1c; color: #fff; }
-    .iucn-CR { background: #7f1d1d; color: #fff; }
-    .iucn-DD { background: #6b7280; color: #fff; }
-    .iucn-NE { background: #6b7280; color: #fff; } /* Not Evaluated — genus-level grouping entries only; same neutral grey as DD */
+   .iucn-scale {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 2px;
+}
+.iucn-scale__cell {
+  display: flex;
+  min-width: 0;
+  height: 1.35rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  background: #e8eef3;
+  color: #5b6b7d;
+  font-size: 0.58rem;
+  font-weight: 600;
+}
+.iucn-scale__cell.is-current {
+  background: #c62828;
+  color: #fff;
+  box-shadow: 0 0 0 1px #9f1d1d;
+}
+.iucn-scale-key {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+@media (min-width: 640px) {
+  .iucn-scale-key { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .iucn-scale-key { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+}
+.iucn-scale-key__item {
+  min-width: 0;
+  padding: 0.45rem 0.5rem;
+  border-left: 2px solid #dbe4ec;
+  background: #f5f8fb;
+}
+.iucn-scale-key__item.is-current {
+  border-left-color: #c62828;
+  background: #fff5f5;
+}
 
     /* ── Month bar ── */
     .month-cell {
@@ -240,6 +273,17 @@
 <!-- ══ JAVASCRIPT ══════════════════════════════════════════════════════ -->
 <script>
   const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const IUCN_CATEGORIES = [
+  { code: 'NE', label: 'Not Evaluated' },
+  { code: 'DD', label: 'Data Deficient' },
+  { code: 'LC', label: 'Least Concern' },
+  { code: 'NT', label: 'Near Threatened' },
+  { code: 'VU', label: 'Vulnerable' },
+  { code: 'EN', label: 'Endangered' },
+  { code: 'CR', label: 'Critically Endangered' },
+  { code: 'EW', label: 'Extinct in the Wild' },
+  { code: 'EX', label: 'Extinct' },
+];
 
   const state = {
     species:      [],   // every species.json entry — used for #slug detail lookups
@@ -257,6 +301,52 @@
   // from the guide grid, search, and species counts: it's an uncertainty
   // bucket, not an extra species in the census.
   function isSpeciesEntry(sp) { return !sp.rank || sp.rank === 'species'; }
+  function iucnCategory(sp) {
+  return IUCN_CATEGORIES.find(category => category.code === sp.iucn_status) || {
+    code: sp.iucn_status || '—',
+    label: sp.iucn_label || 'Status unavailable',
+  };
+}
+
+function buildIucnScale(sp, includeLegend = false) {
+  const current = iucnCategory(sp);
+  const cells = IUCN_CATEGORIES.map(category => `
+    <span class="iucn-scale__cell${category.code === current.code ? ' is-current' : ''}"
+      title="${category.code} — ${category.label}" aria-hidden="true">${category.code}</span>
+  `).join('');
+  const legend = includeLegend ? `
+    <div class="iucn-scale-key mt-3">
+      ${IUCN_CATEGORIES.map(category => `
+        <div class="iucn-scale-key__item${category.code === current.code ? ' is-current' : ''}">
+          <span class="block text-[10px] font-bold text-[#0b1f33]">${category.code}</span>
+          <span class="block text-[10px] leading-tight text-[#5b6b7d]">${category.label}</span>
+        </div>
+      `).join('')}
+    </div>
+  ` : '';
+
+  return `
+    <div>
+      <div class="iucn-scale" role="img"
+        aria-label="IUCN Red List scale. Current category: ${current.label} (${current.code}).">
+        ${cells}
+      </div>
+      ${legend}
+    </div>
+  `;
+}
+
+function renderIucnScaleKey() {
+  const reference = document.getElementById('iucn-scale-reference');
+  const key = document.getElementById('iucn-scale-key');
+  key.innerHTML = IUCN_CATEGORIES.map(category => `
+    <div class="iucn-scale-key__item">
+      <span class="block text-[10px] font-bold text-[#0b1f33]">${category.code}</span>
+      <span class="block text-[10px] leading-tight text-[#5b6b7d]">${category.label}</span>
+    </div>
+  `).join('');
+  reference.classList.remove('hidden');
+}
 
   // ── Init ────────────────────────────────────────────────────────────
 
@@ -333,6 +423,7 @@
       return;
     }
     emptyEl.classList.add('hidden');
+    renderIucnScaleKey();
 
     grid.innerHTML = filtered.map(sp => `
       <article
@@ -373,6 +464,13 @@
             </span>
           </div>
           <p class="text-xs italic text-[#5b6b7d] mb-3">${sp.scientific_name}</p>
+          <section id="iucn-scale-reference" class="hidden mb-5 rounded-lg border border-[#dbe4ec] bg-white p-4" aria-label="IUCN Red List status scale">
+  <div class="mb-3">
+    <h2 class="text-sm font-semibold text-[#0b1f33]">IUCN Red List categories</h2>
+    <p class="mt-0.5 text-xs text-[#5b6b7d]">Each species card marks its category in red on the full scale.</p>
+  </div>
+  <div id="iucn-scale-key" class="iucn-scale-key"></div>
+</section>
           <div class="flex items-center gap-3 text-xs text-[#5b6b7d] border-t border-[#e3eaf0] pt-2.5">
             <span title="Typical length"><span aria-hidden="true">↔</span> ${sp.length_m} m</span>
             <span class="text-[#dbe4ec]">|</span>
@@ -410,14 +508,18 @@
 
     document.getElementById('detail-content').innerHTML = `
       <div class="border-b border-[#dbe4ec] pb-6 mb-8">
-        <div class="flex flex-wrap items-center gap-3 mb-2">
-          <span class="iucn-${sp.iucn_status} text-xs font-bold px-2 py-0.5 rounded" title="IUCN Red List status: ${sp.iucn_label}">
-            IUCN ${sp.iucn_status} — ${sp.iucn_label}
-          </span>
-          <span class="text-xs font-semibold px-2 py-0.5 rounded bg-[#d8e6f0] text-[#5b6b7d] capitalize">${sp.type}</span>
-        </div>
-        <h1 class="text-3xl md:text-4xl font-bold text-[#0b1f33] mb-1">${sp.common_name}</h1>
-        <p class="text-lg italic text-[#5b6b7d]">${sp.scientific_name}</p>
+        <div class="flex items-start justify-between gap-2 mb-1">
+  <h2 class="text-base font-bold text-[#0b1f33] leading-tight">${sp.common_name}</h2>
+</div>
+<p class="text-xs italic text-[#5b6b7d] mb-3">${sp.scientific_name}</p>
+<div class="mb-3">
+  <p class="mb-1.5 text-[11px] text-[#5b6b7d]">
+    IUCN status:
+    <strong class="font-semibold text-[#0b1f33]">${escapeHTML(iucnCategory(sp).label)}</strong>
+    <span class="font-medium">(${escapeHTML(iucnCategory(sp).code)})</span>
+  </p>
+  ${buildIucnScale(sp)}
+</div>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
