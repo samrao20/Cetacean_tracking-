@@ -45,6 +45,17 @@
   outline: 2px solid #c62828;
   outline-offset: 1px;
 }
+    .iucn-card-status {
+  width: 2.15rem;
+  height: 1.35rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 2px;
+  font-size: 0.66rem;
+  font-weight: 700;
+}
 .iucn-scale-key {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -477,12 +488,14 @@ function renderIucnScaleKey() {
         <div class="p-4">
           <div class="flex items-start justify-between gap-2 mb-1">
             <h2 class="text-base font-bold text-[#0b1f33] leading-tight">${sp.common_name}</h2>
-            <span class="iucn-${sp.iucn_status} text-[10px] font-bold px-1.5 py-0.5 rounded shrink-0" title="IUCN status: ${sp.iucn_label}">
-              ${sp.iucn_status}
-            </span>
+           <span
+  class="iucn-card-status iucn-scale__cell--${iucnCategory(sp).code}"
+  title="IUCN status: ${escapeHTML(iucnCategory(sp).label)}"
+>
+  ${escapeHTML(iucnCategory(sp).code)}
+</span>
           </div>
           <p class="text-xs italic text-[#5b6b7d] mb-3">${sp.scientific_name}</p> 
-          <div class="mb-3">
   <p class="mb-1.5 text-[11px] text-[#5b6b7d]">
     IUCN status:
     <strong class="font-semibold text-[#0b1f33]">${escapeHTML(iucnCategory(sp).label)}</strong>
