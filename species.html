@@ -213,6 +213,14 @@
 
     <!-- Card grid -->
     <div class="max-w-6xl mx-auto px-4 pb-16">
+      <div class="mb-3">
+  <p class="mb-1.5 text-[11px] text-[#5b6b7d]">
+    IUCN status:
+    <strong class="font-semibold text-[#0b1f33]">${escapeHTML(iucnCategory(sp).label)}</strong>
+    <span class="font-medium">(${escapeHTML(iucnCategory(sp).code)})</span>
+  </p>
+  ${buildIucnScale(sp)}
+</div>
       <div id="species-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4" role="list">
         <!-- Populated by JS -->
       </div>
@@ -463,14 +471,7 @@ function renderIucnScaleKey() {
               ${sp.iucn_status}
             </span>
           </div>
-          <p class="text-xs italic text-[#5b6b7d] mb-3">${sp.scientific_name}</p>
-          <section id="iucn-scale-reference" class="hidden mb-5 rounded-lg border border-[#dbe4ec] bg-white p-4" aria-label="IUCN Red List status scale">
-  <div class="mb-3">
-    <h2 class="text-sm font-semibold text-[#0b1f33]">IUCN Red List categories</h2>
-    <p class="mt-0.5 text-xs text-[#5b6b7d]">Each species card marks its category in red on the full scale.</p>
-  </div>
-  <div id="iucn-scale-key" class="iucn-scale-key"></div>
-</section>
+          <p class="text-xs italic text-[#5b6b7d] mb-3">${sp.scientific_name}</p> 
           <div class="flex items-center gap-3 text-xs text-[#5b6b7d] border-t border-[#e3eaf0] pt-2.5">
             <span title="Typical length"><span aria-hidden="true">↔</span> ${sp.length_m} m</span>
             <span class="text-[#dbe4ec]">|</span>
