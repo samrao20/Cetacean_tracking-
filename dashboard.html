@@ -378,7 +378,7 @@
         atoll: normaliseAtoll(r.atoll),
         count: parseCountRange(r.count_range),
         notes: r.notes || '',
-        contributor: r.submitter_phone_hash || '',
+                contributor: r.source === 'excel' ? (r.observer || '') : '',
       };
     });
   }
@@ -424,7 +424,7 @@
         const client = supabase.createClient(window.SUPABASE_URL, window.SUPABASE_ANON_KEY);
         const data = await fetchAllRows((from, to) => client
           .from('sightings')
-          .select('id, atoll, count_range, sighting_date, notes, submitter_phone_hash, species:species_id(slug, common_name)')
+                    .select('id, atoll, count_range, sighting_date, notes, source, observer, species:species_id(slug, common_name)')
           .eq('status', 'verified')
           .order('sighting_date', { ascending: false })
           .range(from, to));
@@ -458,13 +458,21 @@
     const total = rows.length;
     const speciesCount = new Set(rows.map(r => r.species_group_slug).filter(Boolean)).size;
     const atollCount = new Set(rows.map(r => r.atoll).filter(Boolean)).size;
-    const contribCount = new Set(rows.map(r => r.contributor).filter(Boolean)).size;
+       const names = new Set();
+    let anonymousCount = 0;
+    rows.forEach(r => {
+      const name = String(r.contributor || '').trim().replace(/\s+/g, ' ').toLowerCase();
+      if (!name || name === 'community observer') return;
+      if (name === 'anonymous') anonymousCount++;
+      else names.add(name);
+    });
+    const contribCount = names.size + anonymousCount;
 
     const STATS = [
       { value: total, label: 'Verified sightings' },
       { value: speciesCount, label: 'Species recorded' },
       { value: atollCount, label: 'Atolls with data' },
-      { value: contribCount, label: 'Contributors' },
+            { value: contribCount, label: 'Estimated contributors' },
     ];
 
     document.getElementById('stats-strip').innerHTML = STATS.map(s => `
