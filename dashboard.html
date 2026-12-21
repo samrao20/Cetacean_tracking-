@@ -132,6 +132,24 @@
 <div class="wave-divider flip bg-[#f5f8fb]" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,32 C240,56 480,8 720,26 C960,44 1200,12 1440,36 L1440,60 L0,60 Z" fill="#f5f8fb"/></svg></div>
 
 <main>
+    <section class="px-4 pt-8" aria-label="Filter dashboard">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-end gap-4">
+      <div>
+        <label for="filter-year" class="block text-xs font-semibold text-[#0b1f33] mb-1">Year</label>
+        <select id="filter-year" disabled class="rounded-lg border border-[#dbe4ec] bg-white px-3 py-2 text-sm text-[#0b1f33]">
+          <option value="">All years</option>
+        </select>
+      </div>
+      <div>
+        <label for="filter-atoll" class="block text-xs font-semibold text-[#0b1f33] mb-1">Atoll</label>
+        <select id="filter-atoll" disabled class="rounded-lg border border-[#dbe4ec] bg-white px-3 py-2 text-sm text-[#0b1f33]">
+          <option value="">All atolls</option>
+        </select>
+      </div>
+      <button id="clear-filters" type="button" disabled class="px-3 py-2 text-sm font-medium text-[#0b6489] hover:underline">Clear filters</button>
+      <p id="filter-summary" class="text-sm text-[#5b6b7d] py-2" role="status" aria-live="polite"></p>
+    </div>
+  </section>
   <section aria-labelledby="stats-heading">
     <h2 id="stats-heading" class="sr-only">Key statistics</h2>
     <div class="border-b border-[#dbe4ec]">
@@ -189,7 +207,7 @@
             <p class="text-xs text-[#5b6b7d]">Seasonal patterns will emerge as the dataset grows.</p>
           </div>
         </div>
-        <p class="text-xs text-[#5b6b7d] mt-3">All verified sightings bucketed by calendar month across all years.</p>
+        <p class="text-xs text-[#5b6b7d] mt-3">Verified sightings grouped by calendar month for the selected filters.</p>
       </div>
     </div>
   </section>
@@ -297,7 +315,8 @@
   const CORAL = '#0ea5e9';
   const LAGOON = '#38bdf8';
   const MONTH_LABELS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-
+  let speciesChart = null;
+  let monthlyChart = null;
   function countUp(el, target) {
     if (REDUCE_MOTION || !target) { el.textContent = target; return; }
     const t0 = performance.now(), dur = 1100;
@@ -466,12 +485,13 @@
 
     const countMap = countBy(rows, 'species_group_name');
     const sorted = Object.entries(countMap).sort((a, b) => b[1] - a[1]);
-    skelEl.classList.add('hidden');
+        skelEl.classList.add('hidden');
+    if (speciesChart) { speciesChart.destroy(); speciesChart = null; }
+    canvas.classList.add('hidden');
+    emptyEl.classList.add('hidden');
+    wrapEl.style.minHeight = '300px';
 
-    if (sorted.length < 2) {
-      emptyEl.classList.remove('hidden');
-      return;
-    }
+    if (sorted.length === 0) {
 
     const h = Math.max(280, sorted.length * 34);
     wrapEl.style.minHeight = h + 'px';
@@ -482,7 +502,7 @@
     const bgs = values.map(v => `rgba(14,165,233,${(0.5 + 0.5 * (v / maxVal)).toFixed(2)})`);
 
     canvas.classList.remove('hidden');
-    new Chart(canvas, {
+        speciesChart = new Chart(canvas, {
       type: 'bar',
       data: {
         labels,
@@ -506,6 +526,9 @@
     const canvas = document.getElementById('monthly-chart');
     const emptyEl = document.getElementById('monthly-empty');
     skelEl.classList.add('hidden');
+        if (monthlyChart) { monthlyChart.destroy(); monthlyChart = null; }
+    canvas.classList.add('hidden');
+    emptyEl.classList.add('hidden');
 
     const monthly = Array(12).fill(0);
     rows.forEach(r => {
@@ -520,7 +543,7 @@
     }
 
     canvas.classList.remove('hidden');
-    new Chart(canvas, {
+        monthlyChart = new Chart(canvas, {
       type: 'line',
       data: {
         labels: MONTH_LABELS,
@@ -594,6 +617,9 @@
     const emptyEl = document.getElementById('matrix-empty');
     const legendEl = document.getElementById('matrix-legend');
     skelEl.classList.add('hidden');
+        renderEl.classList.add('hidden');
+    legendEl.classList.add('hidden');
+    emptyEl.classList.add('hidden');
 
     if (rows.length === 0) {
       emptyEl.classList.remove('hidden');
@@ -646,12 +672,12 @@
     legendEl.classList.remove('hidden');
   }
 
-  function enableCSV(rows) {
+    function enableCSV(getRows) {
     const btn = document.getElementById('csv-btn');
     btn.disabled = false;
     btn.addEventListener('click', () => {
       const header = 'species,atoll,date,count,notes';
-      const lines = rows.map(r => [
+            const lines = getRows().map(r => [
         `"${r.species_name}"`,
         `"${r.atoll}"`,
         r.date,
@@ -668,12 +694,52 @@
     });
   }
 
-  function updateLastUpdatedText(rows) {
+    function updateLastUpdatedText(rows) {
     const el = document.getElementById('last-updated-text');
     const sorted = rows.filter(r => r.date).sort((a, b) => new Date(b.date) - new Date(a.date));
-    if (sorted.length > 0) {
-      el.textContent = `Most recent sighting: ${formatDate(sorted[0].date)}`;
+    el.textContent = sorted.length > 0
+      ? `Most recent sighting: ${formatDate(sorted[0].date)}`
+      : 'No sightings for the selected filters';
+  }
+
+  async function init() {
+    const { rows, source } = await loadData();
+    const yearFilter = document.getElementById('filter-year');
+    const atollFilter = document.getElementById('filter-atoll');
+    const clearButton = document.getElementById('clear-filters');
+    const summary = document.getElementById('filter-summary');
+    let filteredRows = rows;
+
+    const years = [...new Set(rows.map(r => (r.date || '').slice(0, 4)).filter(y => /^\d{4}$/.test(y)))].sort().reverse();
+    const atolls = [...new Set(rows.map(r => r.atoll).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+    years.forEach(year => yearFilter.add(new Option(year, year)));
+    atolls.forEach(atoll => atollFilter.add(new Option(atoll, atoll)));
+    yearFilter.disabled = atollFilter.disabled = clearButton.disabled = rows.length === 0;
+
+    function renderFiltered() {
+      filteredRows = rows.filter(r =>
+        (!yearFilter.value || (r.date || '').slice(0, 4) === yearFilter.value) &&
+        (!atollFilter.value || r.atoll === atollFilter.value)
+      );
+      summary.textContent = `${filteredRows.length} matching sighting${filteredRows.length === 1 ? '' : 's'}`;
+      renderStats(filteredRows, source);
+      renderSpeciesChart(filteredRows);
+      renderMonthlyChart(filteredRows);
+      renderNotable(filteredRows);
+      renderMatrix(filteredRows);
+      updateLastUpdatedText(filteredRows);
+      document.getElementById('csv-btn').disabled = filteredRows.length === 0;
     }
+
+    yearFilter.addEventListener('change', renderFiltered);
+    atollFilter.addEventListener('change', renderFiltered);
+    clearButton.addEventListener('click', () => {
+      yearFilter.value = '';
+      atollFilter.value = '';
+      renderFiltered();
+    });
+    if (rows.length > 0) enableCSV(() => filteredRows);
+    renderFiltered();
   }
 
   async function init() {
