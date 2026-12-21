@@ -491,7 +491,10 @@
     emptyEl.classList.add('hidden');
     wrapEl.style.minHeight = '300px';
 
-    if (sorted.length === 0) {
+        if (sorted.length === 0) {
+      emptyEl.classList.remove('hidden');
+      return;
+    }
 
     const h = Math.max(280, sorted.length * 34);
     wrapEl.style.minHeight = h + 'px';
@@ -741,18 +744,7 @@
     if (rows.length > 0) enableCSV(() => filteredRows);
     renderFiltered();
   }
-
-  async function init() {
-    const { rows, source } = await loadData();
-    renderStats(rows, source);
-    renderSpeciesChart(rows);
-    renderMonthlyChart(rows);
-    renderNotable(rows);
-    renderMatrix(rows);
-    updateLastUpdatedText(rows);
-    if (rows.length > 0) enableCSV(rows);
-  }
-
+  
   init();
 })();
 </script>
