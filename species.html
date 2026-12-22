@@ -75,7 +75,7 @@
 }
 .iucn-scale-key__item.is-current {
   border-left-color: #c62828;
-  background: #fff5f5;
+  
 }
 
     /* ── Month bar ── */
@@ -371,9 +371,9 @@ function renderIucnScaleKey() {
   const reference = document.getElementById('iucn-scale-reference');
   const key = document.getElementById('iucn-scale-key');
   key.innerHTML = IUCN_CATEGORIES.map(category => `
-    <div class="iucn-scale-key__item">
-      <span class="block text-[10px] font-bold text-[#0b1f33]">${category.code}</span>
-      <span class="block text-[10px] leading-tight text-[#5b6b7d]">${category.label}</span>
+        <div class="iucn-scale-key__item iucn-scale__cell--${category.code}">
+      <span class="block text-[10px] font-bold">${category.code}</span>
+      <span class="block text-[10px] leading-tight">${category.label}</span>
     </div>
   `).join('');
   reference.classList.remove('hidden');
@@ -503,7 +503,7 @@ function renderIucnScaleKey() {
     <strong class="font-semibold text-[#0b1f33]">${escapeHTML(iucnCategory(sp).label)}</strong>
     <span class="font-medium">(${escapeHTML(iucnCategory(sp).code)})</span>
   </p>
-  ${buildIucnScale(sp)}
+  
 </div>
           <div class="flex items-center gap-3 text-xs text-[#5b6b7d] border-t border-[#e3eaf0] pt-2.5">
             <span title="Typical length"><span aria-hidden="true">↔</span> ${sp.length_m} m</span>
@@ -552,7 +552,7 @@ function renderIucnScaleKey() {
     <strong class="font-semibold text-[#0b1f33]">${escapeHTML(iucnCategory(sp).label)}</strong>
     <span class="font-medium">(${escapeHTML(iucnCategory(sp).code)})</span>
   </p>
-  ${buildIucnScale(sp)}
+  
 </div>
       </div>
 
