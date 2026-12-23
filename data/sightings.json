@@ -11,7 +11,7 @@
     "observer": "Four Seasons",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa7992a251eaae19873d1",
@@ -25,7 +25,9 @@
     "observer": "James Ray",
     "groupSize": 90,
     "behaviour": "90 spinner dolphins inside the lagoon, lots of jumping and spinning. 10+ calves obsverved and lots of mating was also noted.",
-    "photoUrl": null
+    "photoUrls": [
+      "https://drive.google.com/thumbnail?id=1UiruZLlOqHyP4BoGfZL_NYtVvvvMWlZ_&sz=w1600"
+    ]
   },
   {
     "id": "x58f1967782b96e978852",
@@ -39,7 +41,7 @@
     "observer": "Ines",
     "groupSize": 6,
     "behaviour": "Second pod of day , pilot whales , swimming near boat and bow riding",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5da6d8ab13eee9a34fca",
@@ -53,7 +55,7 @@
     "observer": "Finn Pollock",
     "groupSize": 35,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8d2be173e0fe335eb267",
@@ -67,7 +69,7 @@
     "observer": "James Ray",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x7d4869cb32e640c3ff69",
@@ -81,7 +83,9 @@
     "observer": "Anonymous",
     "groupSize": 20,
     "behaviour": "Pod of 20 short finned pilot whales travelling north.",
-    "photoUrl": null
+    "photoUrls": [
+      "https://drive.google.com/thumbnail?id=1Qk5O20QO68xtZ3Wa2uTLNSaOnjqMoGPa&sz=w1600"
+    ]
   },
   {
     "id": "x8cb763a848432faf6182",
@@ -95,7 +99,7 @@
     "observer": "James Ray",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x11581f7e68566225564f",
@@ -109,7 +113,7 @@
     "observer": "James Ray",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa6c47c5532b5efdd7368",
@@ -123,7 +127,7 @@
     "observer": "Naisam",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5572916ac943b19779e6",
@@ -137,7 +141,7 @@
     "observer": "Reefscapers",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe56e12ec5aaeaa797e83",
@@ -151,7 +155,7 @@
     "observer": "Alva",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xcb40a1377b85e7e0cd0a",
@@ -165,7 +169,9 @@
     "observer": "Andrew and Diana Earle",
     "groupSize": 5,
     "behaviour": "5 Indo pacific bottlenose, seen underwater whilst snorkleing. Pod approached swimmers, getting within 1 meter of the swimmers. Habitat shows them on the edge of the reef, mainly near the surface.",
-    "photoUrl": null
+    "photoUrls": [
+      "https://drive.google.com/thumbnail?id=1_b3Hp38rgusZgbebxI0c5EEFE254FbVA&sz=w1600"
+    ]
   },
   {
     "id": "x09dd75101aa17f04e277",
@@ -179,7 +185,7 @@
     "observer": "Erin Yungblut",
     "groupSize": 25,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd6d006a61fc14edab55c",
@@ -193,7 +199,7 @@
     "observer": "Naisam",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6ed7a986b87c73724618",
@@ -207,7 +213,7 @@
     "observer": "Sarah Franke",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6ea73c436f013be00ed9",
@@ -221,7 +227,7 @@
     "observer": "Sarah Franke",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x974d9ed1c364475e59c4",
@@ -235,7 +241,7 @@
     "observer": "Andy Simmons",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x402590f1bfcefcec55a4",
@@ -249,7 +255,7 @@
     "observer": "James Ray",
     "groupSize": 30,
     "behaviour": "small pod around the edge of the sand bank, not much activity",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x4695e983efd56543f8e6",
@@ -263,7 +269,7 @@
     "observer": "James Ray",
     "groupSize": 120,
     "behaviour": "travelling out of atoll to open ocean to feeding grounds",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa770a3a06ada2f60bafe",
@@ -277,7 +283,7 @@
     "observer": "James Ray",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc6b227877528dad11538",
@@ -291,7 +297,7 @@
     "observer": "James Ray",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3fa99082d6f9f5c483bf",
@@ -305,7 +311,7 @@
     "observer": "Erin Yungblut",
     "groupSize": 4,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x362b041b73f61f12a458",
@@ -319,7 +325,9 @@
     "observer": "Erin Yungblut",
     "groupSize": 22,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": [
+      "https://drive.google.com/thumbnail?id=18ahhSYPjaGX7WVC1MehFQTtYQc9T0stE&sz=w1600"
+    ]
   },
   {
     "id": "x7ad83adeb92a077587d8",
@@ -333,7 +341,7 @@
     "observer": "James Ray",
     "groupSize": 3,
     "behaviour": "3 bottlenose, maybe indo pacific as they seemed smaller, but hard to ID. One calf present",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc6b4a02603a0d1e11817",
@@ -347,7 +355,7 @@
     "observer": "Andy Simmons",
     "groupSize": 40,
     "behaviour": "were in the same spot for over 3 hours and were very active spinning",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0a297f4ecb1a5a6ddf6e",
@@ -361,7 +369,7 @@
     "observer": "James Ray",
     "groupSize": 4,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xef0fd74f875392138af5",
@@ -375,7 +383,7 @@
     "observer": "James Ray",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x87c6c3e3705383284a40",
@@ -389,7 +397,7 @@
     "observer": "Andy Simmons",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x600b6b3f8e6aa86300fa",
@@ -403,7 +411,7 @@
     "observer": "Jess Church",
     "groupSize": 20,
     "behaviour": "mating",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x971d957fc42db30653cf",
@@ -417,7 +425,7 @@
     "observer": "Finn Reefscapers",
     "groupSize": 12,
     "behaviour": "Lots of boats on top of the pod, haven't been seen in a few months.",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x24b93142c5d6fc7f355d",
@@ -431,7 +439,7 @@
     "observer": "Carla Four Seasons",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x716b3c0a276d24521420",
@@ -445,7 +453,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb6e82ae0e154e25f148d",
@@ -459,7 +467,7 @@
     "observer": "Andy Simmons",
     "groupSize": 250,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd2277a89ad28f31f5bb1",
@@ -473,7 +481,7 @@
     "observer": "Andy Simmons",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3df2c0892595513996de",
@@ -487,7 +495,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf6b645bb6ce5f540b6d0",
@@ -501,7 +509,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 3,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc4c607f83c3449a8a667",
@@ -515,7 +523,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 150,
     "behaviour": "Lots of mating observed",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbe3f41bf198c987dd5ea",
@@ -529,7 +537,7 @@
     "observer": "Erin Yungblut",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x7091a0252c24929d5453",
@@ -543,7 +551,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x034089fcd37cf4a4c491",
@@ -557,7 +565,7 @@
     "observer": "James Ray",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5d77f00262117c602ea8",
@@ -571,7 +579,7 @@
     "observer": "James Ray",
     "groupSize": 250,
     "behaviour": "Lots of mating observed",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x83804d61479b35b227c2",
@@ -585,7 +593,7 @@
     "observer": "James Ray",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x439b22f52c9fc82202cb",
@@ -599,7 +607,7 @@
     "observer": "James Ray",
     "groupSize": 250,
     "behaviour": "Travelling from Reethi Beah to Kamadhoo, lots of mating seen",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9c42fd44fae75717ae1c",
@@ -613,7 +621,7 @@
     "observer": "James Ray",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x457319b7ee78bf491d6f",
@@ -627,7 +635,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 50,
     "behaviour": "hanging around the channel",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x642485b9fcdee7c51f9a",
@@ -641,7 +649,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x71978838233ab31d47aa",
@@ -655,7 +663,7 @@
     "observer": "James Ray",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1e9b7861d9332c6c8765",
@@ -669,7 +677,7 @@
     "observer": "James Ray",
     "groupSize": 2,
     "behaviour": "Hunting very shallow, sliding across the sand",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa3df3584eb3a721333d3",
@@ -683,7 +691,7 @@
     "observer": "James Ray",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xac558a12668d1e96db42",
@@ -697,7 +705,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xdba985ae1555f8bfef4f",
@@ -711,7 +719,7 @@
     "observer": "James Ray",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x4b6d93d592410cd8b499",
@@ -725,7 +733,7 @@
     "observer": "Naisam",
     "groupSize": 25,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x91b2c59f046a3450c6c2",
@@ -739,7 +747,7 @@
     "observer": "Naisam",
     "groupSize": 12,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8023a44f805d43d06e29",
@@ -753,7 +761,7 @@
     "observer": "Naisam",
     "groupSize": 330,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8ee7fb33b25fe7ae7e20",
@@ -767,7 +775,7 @@
     "observer": "Naisam",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x97dd4c7ac3f7a2b29ffd",
@@ -781,7 +789,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x185ebc1bad0f65deaa8c",
@@ -795,7 +803,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x02215957faba2d2688be",
@@ -809,7 +817,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 7,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbd25ceb6791c26dca27f",
@@ -823,7 +831,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xde852ab0aa51db61ca30",
@@ -837,7 +845,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 200,
     "behaviour": "crusing around the channel",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xac9d66eccf431aab73a6",
@@ -851,7 +859,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 7,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd58740ffe0ed00bac2ff",
@@ -865,7 +873,9 @@
     "observer": "Isidora Carvajal",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": [
+      "https://drive.google.com/thumbnail?id=1wfQFW1PbkWHtp6jdq9TnJ-ud1t0UJ16S&sz=w1600"
+    ]
   },
   {
     "id": "xae56ff4f3eece00ba704",
@@ -879,7 +889,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8185e615def3ce1b8651",
@@ -893,7 +903,7 @@
     "observer": "Rebeca Manta Trust",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x39c15f65b3fabfe9f45c",
@@ -907,7 +917,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8406822bbce61ce7db23",
@@ -921,7 +931,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 250,
     "behaviour": "traveling south",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9d309cd8b7acd9d0ef38",
@@ -935,7 +945,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 25,
     "behaviour": "traveling south",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbb3faabd92cea716c934",
@@ -949,7 +959,7 @@
     "observer": "James Ray",
     "groupSize": 3,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0912dd24fd441d942a28",
@@ -963,7 +973,7 @@
     "observer": "James Ray",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x16157260dad40e05ece6",
@@ -977,7 +987,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 3,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf1d35fc09794a9d85b46",
@@ -991,7 +1001,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 200,
     "behaviour": "cruising east",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x41e6e05676c7af8a9e1c",
@@ -1005,7 +1015,7 @@
     "observer": "Billy Manta Trust",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x378d54c6ae329aba3a94",
@@ -1019,7 +1029,7 @@
     "observer": "Andy Simmons",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc75bff819b79f55da4a4",
@@ -1033,7 +1043,7 @@
     "observer": "Andy Simmons",
     "groupSize": 6,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x357b28ef3f89d162a65d",
@@ -1047,7 +1057,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xea95083768696e7f1130",
@@ -1061,7 +1071,9 @@
     "observer": "Ayu Jie (Maldives Cetaceans Facebook Group)",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": [
+      "https://drive.google.com/thumbnail?id=1KE3N6VMEyyJIFY0ymy2Lffp2YK6PgKPu&sz=w1600"
+    ]
   },
   {
     "id": "x48225cecbe43ebc8b731",
@@ -1075,7 +1087,7 @@
     "observer": "James Ray",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8891fe28f4a7a41271bf",
@@ -1089,7 +1101,7 @@
     "observer": "James Ray",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc3c30ba490b46b636ab8",
@@ -1103,7 +1115,7 @@
     "observer": "Seb via Reefscapers",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa86510c5e4ac40001ad1",
@@ -1117,7 +1129,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd600bfd7502c0fc376aa",
@@ -1131,7 +1143,7 @@
     "observer": "James Reefscapers",
     "groupSize": 10,
     "behaviour": "Tursiop Truncatus",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8756b15955eea99c87d5",
@@ -1145,7 +1157,7 @@
     "observer": "James Reefscapers",
     "groupSize": 300,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x78cc89a9d537aa4f671b",
@@ -1159,7 +1171,7 @@
     "observer": "James Reefscapers",
     "groupSize": 3,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe9569a9a30c8b827e98a",
@@ -1173,7 +1185,7 @@
     "observer": "Fauz Manta Trust",
     "groupSize": 6,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9f8eb131e25a742c473c",
@@ -1187,7 +1199,7 @@
     "observer": "Rebeca Manta Trust",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa98b3d01afc246d565b2",
@@ -1201,7 +1213,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 3,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x97d89b4c7626803b55b9",
@@ -1215,7 +1227,7 @@
     "observer": "Rosie",
     "groupSize": 3,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb38f7d35f565e3d22dc1",
@@ -1229,7 +1241,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 8,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0066c0ac6291149803f5",
@@ -1243,7 +1255,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x47717636363259774787",
@@ -1257,7 +1269,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6e7bd943bc23c32a9537",
@@ -1271,7 +1283,7 @@
     "observer": "Rosie",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x372e51f6ede5fa77dbf0",
@@ -1285,7 +1297,7 @@
     "observer": "James Reefscapers",
     "groupSize": 80,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf43ecff89fcc2782ccab",
@@ -1299,7 +1311,7 @@
     "observer": "James Reefscapers",
     "groupSize": 30,
     "behaviour": "Tursiop Aduncus",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6e4df74d410aa84c4d07",
@@ -1313,7 +1325,7 @@
     "observer": "James Reefscapers",
     "groupSize": 15,
     "behaviour": "Tursiop Aduncus",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2f99eea85e1b0450c9e7",
@@ -1327,7 +1339,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x397bf8e59b6c7a6502a0",
@@ -1341,7 +1353,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbe38435991d30e1ae068",
@@ -1355,7 +1367,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 23,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1027cc5dfbc5e88761df",
@@ -1369,7 +1381,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5a35eafa738dea85287d",
@@ -1383,7 +1395,7 @@
     "observer": "James Reefscapers",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6a39688daa779e80c32a",
@@ -1397,7 +1409,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2fe269234eb7abddb8fd",
@@ -1411,7 +1423,7 @@
     "observer": "Sofia Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x61c4e0189cbf4c02f6bf",
@@ -1425,7 +1437,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe4768b7979fa70e78ef4",
@@ -1439,7 +1451,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x973e6e36c83e05ea99c2",
@@ -1453,7 +1465,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 270,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xfe4c48f8da6a898b1b05",
@@ -1467,7 +1479,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x530039918032706101b3",
@@ -1481,7 +1493,7 @@
     "observer": "Zoe Manta Trust",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x720f5547d0aa137bfc04",
@@ -1495,7 +1507,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x39be687ab6db8d12b91f",
@@ -1509,7 +1521,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 21,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa513a795d70dd5cdd22e",
@@ -1523,7 +1535,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xeb1f3a0762761ea3f62e",
@@ -1537,7 +1549,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 240,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x81d708462e336317574c",
@@ -1551,7 +1563,7 @@
     "observer": "Marie Reefscapers",
     "groupSize": 6,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3ccf51317b4c3bef5e31",
@@ -1565,7 +1577,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 8,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xecf4cb1702f542a00eac",
@@ -1579,7 +1591,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x65ed880e32692cfea5ed",
@@ -1593,7 +1605,7 @@
     "observer": "Erin Ritz Carlton",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xed1cee770228c31725e3",
@@ -1607,7 +1619,7 @@
     "observer": "Beckie Manta Trust",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x69571bfaf24d49c98b56",
@@ -1621,7 +1633,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x39be2f3ab993ac274866",
@@ -1635,7 +1647,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd617e10680903e4113b2",
@@ -1649,7 +1661,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x781a43d5f56649909da5",
@@ -1663,7 +1675,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x17671b5ea68b218c8822",
@@ -1677,7 +1689,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 240,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x99eae71121074dac50ff",
@@ -1691,7 +1703,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb48981b653e734848ebd",
@@ -1705,7 +1717,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0c8ba506221d85114153",
@@ -1719,7 +1731,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x27fc48e05c416ec00f0a",
@@ -1733,7 +1745,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb9d854158f3581931030",
@@ -1747,7 +1759,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 3,
     "behaviour": "Tursiop Aduncus",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xff95a762de464b1b07e2",
@@ -1761,7 +1773,7 @@
     "observer": "Isi Reefscapers",
     "groupSize": null,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xef19a3c396852e0861d8",
@@ -1775,7 +1787,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x75cfd4a8c298abafe0df",
@@ -1789,7 +1801,7 @@
     "observer": "Meesam Reefscapers",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x14f283ea81ef1a4055da",
@@ -1803,7 +1815,7 @@
     "observer": "Meesam Reefscapers",
     "groupSize": 3,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9be193839095024fb1b7",
@@ -1817,7 +1829,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 3,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf50454d1b1a51883b793",
@@ -1831,7 +1843,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x4c5bc3a0b998a440632d",
@@ -1845,7 +1857,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x29aa118905fdebf7efb5",
@@ -1859,7 +1871,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x334b78a935d32e1dd44d",
@@ -1873,7 +1885,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x47bd0692cf2c8ee9526f",
@@ -1887,7 +1899,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa500915c59269043c8e0",
@@ -1901,7 +1913,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x301e6cd823724c1aea8d",
@@ -1915,7 +1927,7 @@
     "observer": "Dua Manta Trust",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2c638eaa1170086835f2",
@@ -1929,7 +1941,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe1fb45a9d644e56e2eaa",
@@ -1943,7 +1955,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 140,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5ef17e6c68cf93d46b71",
@@ -1957,7 +1969,7 @@
     "observer": "Naisam Reefscapers",
     "groupSize": 5,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2448de095a38a22b4580",
@@ -1971,7 +1983,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 25,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5e6a3859527cf3203ad3",
@@ -1985,7 +1997,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 160,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe44545361c7ebfb4cd89",
@@ -1999,7 +2011,7 @@
     "observer": "Elaine Goh",
     "groupSize": null,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2bb4c5b074804d70c6a0",
@@ -2013,7 +2025,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 75,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x12297067c785852c7763",
@@ -2027,7 +2039,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xaddc0e8b338748af955c",
@@ -2041,7 +2053,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 25,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x259b3833437f97996013",
@@ -2055,7 +2067,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 4,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9ee6ba6aa1264ba48513",
@@ -2069,7 +2081,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6685fa23bd2ba24e70ed",
@@ -2083,7 +2095,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 5,
     "behaviour": "Tursiops Turcatus",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa9a1541dd1a7e8cdfd56",
@@ -2097,7 +2109,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa7538f980ef83b21ca03",
@@ -2111,7 +2123,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 3,
     "behaviour": "Tursiop Aduncus",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x729321dc3c5172dcd816",
@@ -2125,7 +2137,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2fd0700b87b6bb686e01",
@@ -2139,7 +2151,7 @@
     "observer": "SH reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2d2d73c6269e67ebea31",
@@ -2153,7 +2165,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2e7f0520fe4dcbc84fb8",
@@ -2167,7 +2179,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa06d4611190410062232",
@@ -2181,7 +2193,7 @@
     "observer": "SH reefscapers",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xeed84e469ba4ef8c25e1",
@@ -2195,7 +2207,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x803c108c36e7854a3df2",
@@ -2209,7 +2221,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 4,
     "behaviour": "Tursiop Aduncus",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8142c602098f6c7b6478",
@@ -2223,7 +2235,7 @@
     "observer": "Maren",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9a1c64878d2621f5c3ca",
@@ -2237,7 +2249,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5f7c8b5835305a1df0a4",
@@ -2251,7 +2263,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8ecfc0de10fe88052329",
@@ -2265,7 +2277,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x16339e91a841a56516f6",
@@ -2279,7 +2291,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8a7dc38fa8a6b3c663b5",
@@ -2293,7 +2305,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xfa08da5d85d89a478720",
@@ -2307,7 +2319,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 140,
     "behaviour": "white dolphin",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbd90c37e018591d595fe",
@@ -2321,7 +2333,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1c90a8d66d06bde6a403",
@@ -2335,7 +2347,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 10,
     "behaviour": "Tursiop Aduncus",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x40f110041c864850b2c3",
@@ -2349,7 +2361,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc0ea12dcab19a4a146fd",
@@ -2363,7 +2375,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 225,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9755438d8def1c4fc87d",
@@ -2377,7 +2389,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 225,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x05e2a05e5a6a71743e1a",
@@ -2391,7 +2403,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x109babb95d610b922516",
@@ -2405,7 +2417,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5cb746d644f9d61e27d2",
@@ -2419,7 +2431,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x95c5b046ab8905938847",
@@ -2433,7 +2445,7 @@
     "observer": "SH reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xaa27005b144586136095",
@@ -2447,7 +2459,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xdcbebd33e2e8ba9cd017",
@@ -2461,7 +2473,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x48fe9eebec31b79a1887",
@@ -2475,7 +2487,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 5,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x565f7c590c9c404d9c9d",
@@ -2489,7 +2501,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x7ab00e8ecded37ea4d46",
@@ -2503,7 +2515,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 240,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5dc1e1cac7b45387712d",
@@ -2517,7 +2529,7 @@
     "observer": "SH reefscapers",
     "groupSize": 80,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x56510ae5b92c8b7ef00c",
@@ -2531,7 +2543,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa8c150e2eac11b7f5bfe",
@@ -2545,7 +2557,7 @@
     "observer": "Rylee Reefscapers",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x97896405a1bee0494fde",
@@ -2559,7 +2571,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0a263f9ff21bd9214a6f",
@@ -2573,7 +2585,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8562ea0e1e3d044b3021",
@@ -2587,7 +2599,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x42881a40eac689eefa1a",
@@ -2601,7 +2613,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 6,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd97e7673883a2433feaf",
@@ -2615,7 +2627,7 @@
     "observer": "Maren",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x909dcb99cb63463b78bc",
@@ -2629,7 +2641,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6c903a0773b73e6bf6a8",
@@ -2643,7 +2655,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x08ca01b8fdb1c1236e6d",
@@ -2657,7 +2669,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": "Tursiops Turcatus",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x71be4e4e2a15fa9b503d",
@@ -2671,7 +2683,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8fd3d5d791d84dac12d7",
@@ -2685,7 +2697,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x557433a31406b8e85ddb",
@@ -2699,7 +2711,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x48f488db84e71a0c9020",
@@ -2713,7 +2725,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 210,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x24f7c761221cffa2a747",
@@ -2727,7 +2739,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb334a000bce20bc24381",
@@ -2741,7 +2753,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1dc3055e6fe54af63d78",
@@ -2755,7 +2767,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x26aa6c9792d974c31d7a",
@@ -2769,7 +2781,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 135,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe3bb5277884d3a5e6dde",
@@ -2783,7 +2795,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd105d9f33bfcaadf7112",
@@ -2797,7 +2809,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 45,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf357775376279b1b759b",
@@ -2811,7 +2823,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe89906cf2f2907d87c7b",
@@ -2825,7 +2837,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xcd14c73026da6c21bf79",
@@ -2839,7 +2851,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 12,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x06da488d0a9625cf51bf",
@@ -2853,7 +2865,7 @@
     "observer": "Manta Trust",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x7c0ac96f57d06a9da7bc",
@@ -2867,7 +2879,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 210,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1366d019bc5c54e9537d",
@@ -2881,7 +2893,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5a7e52054f54e97340e4",
@@ -2895,7 +2907,7 @@
     "observer": "Falvia Reefscapers",
     "groupSize": 4,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb9c7ef48f4b032071636",
@@ -2909,7 +2921,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf91c5f9deba295230a32",
@@ -2923,7 +2935,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6b7ed43ae706e08aa750",
@@ -2937,7 +2949,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 80,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x799899be3189fdcb7ced",
@@ -2951,7 +2963,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x95c0063f12417989affe",
@@ -2965,7 +2977,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa085dd18cf1f0e37a0f8",
@@ -2979,7 +2991,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5156470f03715a990430",
@@ -2993,7 +3005,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2867e7f5ec0284d16bb8",
@@ -3007,7 +3019,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 4,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9d570234f538412e6047",
@@ -3021,7 +3033,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x442d2308a4b7a1a4a3a9",
@@ -3035,7 +3047,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x04a3c7ae5b828a5be0c6",
@@ -3049,7 +3061,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6cfabb098be3efa5e333",
@@ -3063,7 +3075,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x78e49bdc6325ecb5b24f",
@@ -3077,7 +3089,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x133f0cf43d3630b28830",
@@ -3091,7 +3103,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 400,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x93c706f05502d9099ca0",
@@ -3105,7 +3117,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2ac6df47e726442bc5a2",
@@ -3119,7 +3131,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x687864eebbe34cdb5beb",
@@ -3133,7 +3145,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 18,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa42efee2853033888653",
@@ -3147,7 +3159,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0ba7c79ac86beed63ece",
@@ -3161,7 +3173,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5fb1c4a90f423e75f032",
@@ -3175,7 +3187,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 110,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbc9381cef546637df5b3",
@@ -3189,7 +3201,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x23b6c8c09ddac6c42550",
@@ -3203,7 +3215,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x4c31230cedd6cfb65c5b",
@@ -3217,7 +3229,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 75,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x44cb7bfbf2ad159fb44d",
@@ -3231,7 +3243,7 @@
     "observer": "Silvio Langner - Sub Oceanic",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x434ca47327064955e848",
@@ -3245,7 +3257,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x78f21b95dd7fc88b25f5",
@@ -3259,7 +3271,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x73606ec98236627a94af",
@@ -3273,7 +3285,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf315146ee095242385d3",
@@ -3287,7 +3299,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 210,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x948c4af48c575f10c8b1",
@@ -3301,7 +3313,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8b8df8399c4212091e52",
@@ -3315,7 +3327,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0e675b24318953a5b736",
@@ -3329,7 +3341,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x00773fe302ead5bd8770",
@@ -3343,7 +3355,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 45,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbc3858e687354df2c2f8",
@@ -3357,7 +3369,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe34602dd41052bd64f82",
@@ -3371,7 +3383,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x38abcc6a4ffdd8f6d2f8",
@@ -3385,7 +3397,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3b94ae343c65de20f4a3",
@@ -3399,7 +3411,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xcf82f03392c91c6f179f",
@@ -3413,7 +3425,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x4cb904d1da442127c004",
@@ -3427,7 +3439,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x227279d3fa95dd96f81f",
@@ -3441,7 +3453,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xffc2091fb8ebc5d16fc5",
@@ -3455,7 +3467,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3e6f5090c4ce5b0e1ed5",
@@ -3469,7 +3481,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xae9e074f6d6d40b443f3",
@@ -3483,7 +3495,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb3a39f6dfc29514bc1f1",
@@ -3497,7 +3509,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 240,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x95a86011adbb63221e72",
@@ -3511,7 +3523,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 135,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x32f7c1a1ee7c926047de",
@@ -3525,7 +3537,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x17ed31bae2cce5c4cb56",
@@ -3539,7 +3551,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd2893ce963668e877e8d",
@@ -3553,7 +3565,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0f1dae4d99baf4ce0862",
@@ -3567,7 +3579,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 80,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8441a9a11d3073315028",
@@ -3581,7 +3593,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x97548babfea859ce9b44",
@@ -3595,7 +3607,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb478a56d54206e001cf8",
@@ -3609,7 +3621,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x4b26823b915fe8deb851",
@@ -3623,7 +3635,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2d837297570807ad99fd",
@@ -3637,7 +3649,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1848299ebae42230500e",
@@ -3651,7 +3663,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9d2de02782db98341232",
@@ -3665,7 +3677,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 27,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x45c187dbe17bd9464de7",
@@ -3679,7 +3691,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0cdd057b03e5d7d89294",
@@ -3693,7 +3705,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x7de388c2f4500660467c",
@@ -3707,7 +3719,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 45,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3953dbb6079f9f17ee0f",
@@ -3721,7 +3733,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3e28e1197e77a8204269",
@@ -3735,7 +3747,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x74dc1b2a0effd2925d9a",
@@ -3749,7 +3761,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd64c3386c59ffcc9d893",
@@ -3763,7 +3775,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbb9f862a5aefa04abc63",
@@ -3777,7 +3789,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xce76187420e6c952ec76",
@@ -3791,7 +3803,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2329448a6965468e167b",
@@ -3805,7 +3817,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 12,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1a3a014970e8ebfbf7b7",
@@ -3819,7 +3831,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 200,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9b174701aa9f35e453b6",
@@ -3833,7 +3845,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe16db1c846c4e9ca279d",
@@ -3847,7 +3859,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1c1fd3cdfe0e417a6339",
@@ -3861,7 +3873,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe0cc4894c775771f6c0d",
@@ -3875,7 +3887,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xaaebbb621b88e6eb7259",
@@ -3889,7 +3901,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xcee1ad5028c5b894f846",
@@ -3903,7 +3915,7 @@
     "observer": "Hassaan Manta Trust",
     "groupSize": 3,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc7c412c2f4c935077cb1",
@@ -3917,7 +3929,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x81529c92ff41c672a4f3",
@@ -3931,7 +3943,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0301ced271dbc39a2a03",
@@ -3945,7 +3957,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 5,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x846f2ca26de8fe61e147",
@@ -3959,7 +3971,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa6699436deb514962e0c",
@@ -3973,7 +3985,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb1b142f05ea2b91eeb62",
@@ -3987,7 +3999,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x107e93e16c2076fbf32d",
@@ -4001,7 +4013,7 @@
     "observer": "Ayu Jie (Maldives Cetaceans Facebook Group)",
     "groupSize": 1,
     "behaviour": "SAMPA zone",
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x053690e9e5ad00bdf92f",
@@ -4015,7 +4027,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x846dcc0dda04cff21994",
@@ -4029,7 +4041,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc04f0b9cc37a6a1c38cd",
@@ -4043,7 +4055,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 20,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x79461adbd9255d600fe3",
@@ -4057,7 +4069,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 24,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa0080b63eb5e082e1cdb",
@@ -4071,7 +4083,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x670352ce624010998d5a",
@@ -4085,7 +4097,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 35,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd851c762bdbef06d4008",
@@ -4099,7 +4111,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa1eec37012803be1419b",
@@ -4113,7 +4125,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0a6fef747f6d9668309f",
@@ -4127,7 +4139,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 45,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8b87870a1e16fdf8ce37",
@@ -4141,7 +4153,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 45,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xcd26835b0c2a14a07435",
@@ -4155,7 +4167,7 @@
     "observer": "Emaan Hussain (Maldives Cetacean Facebook Group)",
     "groupSize": 4,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x94b556fcf3078a6ab55c",
@@ -4169,7 +4181,7 @@
     "observer": "Maavin Faure(Maldives Cetaceans Facebook Group)",
     "groupSize": 5,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x803db6b86b5a85e75a7c",
@@ -4183,7 +4195,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 35,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x05440ab4d42c15e02709",
@@ -4197,7 +4209,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa64574a363644b1e9f69",
@@ -4211,7 +4223,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5cc589166cec717c3a22",
@@ -4225,7 +4237,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x645b604943daecb950d9",
@@ -4239,7 +4251,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd696149b6f75212680f9",
@@ -4253,7 +4265,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 300,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd30bc4673a7665316df4",
@@ -4267,7 +4279,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2b1bb269bdade622773d",
@@ -4281,7 +4293,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 24,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5178dcb0ddeedd12eb3b",
@@ -4295,7 +4307,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 8,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9517831c597d03d42590",
@@ -4309,7 +4321,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 45,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xfb57faf18c6816b9dce3",
@@ -4323,7 +4335,7 @@
     "observer": "Agne Vela Project",
     "groupSize": 25,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6987dae292524137f940",
@@ -4337,7 +4349,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x964c13de1cfe8916f53d",
@@ -4351,7 +4363,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe9825154e10e14ba67b5",
@@ -4365,7 +4377,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1c3721b166098ca69131",
@@ -4379,7 +4391,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x1763910421cd8b8a6e2c",
@@ -4393,7 +4405,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 40,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0afdcdfab10cf3ced775",
@@ -4407,7 +4419,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb69de273752dfde14542",
@@ -4421,7 +4433,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x73688191a1db61de110d",
@@ -4435,7 +4447,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe6b2adf6aec880d65db1",
@@ -4449,7 +4461,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc632b4122ada319e528f",
@@ -4463,7 +4475,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xfdb23516c349399f9749",
@@ -4477,7 +4489,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x03173f6b7dbff402e642",
@@ -4491,7 +4503,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x88f68a9c0ed52c5d8173",
@@ -4505,7 +4517,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3000aa4cc71467e525a7",
@@ -4519,7 +4531,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa03a35128211a7bc4365",
@@ -4533,7 +4545,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x764e709f229abc0e8475",
@@ -4547,7 +4559,7 @@
     "observer": "Ayu Jie (Maldives Cetaceans Facebook Group)",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x99525d1fc86b48eb7752",
@@ -4561,7 +4573,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9520d00cfc15bdcc356a",
@@ -4575,7 +4587,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0e50126389bdedb86dc7",
@@ -4589,7 +4601,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x82501b83da4c6da15617",
@@ -4603,7 +4615,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe4fb9cf6536582b0cc66",
@@ -4617,7 +4629,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 25,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa2212a861b3daaf21fb3",
@@ -4631,7 +4643,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 12,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xaa77820bb942dfae5c40",
@@ -4645,7 +4657,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa0843d5385ca1638bf9a",
@@ -4659,7 +4671,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xdf559ddd23da9ec1e814",
@@ -4673,7 +4685,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xec5e3afb731b23301d89",
@@ -4687,7 +4699,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0128653d5c393f27d58d",
@@ -4701,7 +4713,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 75,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5a6fe041cbe066461294",
@@ -4715,7 +4727,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb2cff82257562edc6f02",
@@ -4729,7 +4741,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 6,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x719e16099b9e90af8bb1",
@@ -4743,7 +4755,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 220,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9782d3a56123c60d6abc",
@@ -4757,7 +4769,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xfe01ef81d47fb43566c4",
@@ -4771,7 +4783,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 300,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x2d312acca18a66fe86e0",
@@ -4785,7 +4797,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x435b0f5553eec4ba74bc",
@@ -4799,7 +4811,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x4d21e885b7601e1654b5",
@@ -4813,7 +4825,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x541179cb85fe1864a340",
@@ -4827,7 +4839,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa6773c0468929fd282be",
@@ -4841,7 +4853,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 45,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb3161faa0fe95076d598",
@@ -4855,7 +4867,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xafb0da6d1334df72f6e2",
@@ -4869,7 +4881,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd703ffb35203424d597a",
@@ -4883,7 +4895,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 240,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x533ee429a20dc0e34f7c",
@@ -4897,7 +4909,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x18b1c64c75eb3db4a07c",
@@ -4911,7 +4923,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 90,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbc8fb9132f0f334578ae",
@@ -4925,7 +4937,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 70,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x65d0641b8b56f0899c3b",
@@ -4939,7 +4951,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xd2d8cf49b757117bfedf",
@@ -4953,7 +4965,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb2b72d0fb606fa1cec16",
@@ -4967,7 +4979,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5b71b22f9ab210b3fe2e",
@@ -4981,7 +4993,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 210,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5843ce19d50f467e0df6",
@@ -4995,7 +5007,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 195,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6fff19568edb8c0c11ef",
@@ -5009,7 +5021,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 75,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x0d8f783e5603105a9128",
@@ -5023,7 +5035,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x9661b94fe3d4bbbd8749",
@@ -5037,7 +5049,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc82e45d1143eb21fa6ad",
@@ -5051,7 +5063,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8a290b75b5434cacd3e8",
@@ -5065,7 +5077,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 15,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x4c229e5c119c37a1929c",
@@ -5079,7 +5091,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3e8e5ad9fee9aa39edd7",
@@ -5093,7 +5105,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 75,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xb954fe14186ee7d0c415",
@@ -5107,7 +5119,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf237894faace93184be6",
@@ -5121,7 +5133,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf1a2760d27ddd4902032",
@@ -5135,7 +5147,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 129,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xc27f71f1d4dd3b86c2b8",
@@ -5149,7 +5161,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa9de309ac7dd80660f37",
@@ -5163,7 +5175,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x31e3e9fec7871c3bc54d",
@@ -5177,7 +5189,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xca13b4a3df7965de4aa7",
@@ -5191,7 +5203,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 75,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x484ba57e3025bbed6935",
@@ -5205,7 +5217,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x28befe8e2af8802e3f64",
@@ -5219,7 +5231,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 50,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5f8c812d39c8d8bfa3f9",
@@ -5233,7 +5245,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x245d239fb57871cb1013",
@@ -5247,7 +5259,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x80654d1405888ceb66b6",
@@ -5261,7 +5273,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa3d0c18b18603d90e6b1",
@@ -5275,7 +5287,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 140,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xdb5f78a8d89483247d31",
@@ -5289,7 +5301,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8033f4c61a5d61ca5947",
@@ -5303,7 +5315,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 300,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe8a0bc23b56818f98cf7",
@@ -5317,7 +5329,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 13,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6ad92ce1b74c5a5d18c4",
@@ -5331,7 +5343,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 69,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x582d3cab202012f8b899",
@@ -5345,7 +5357,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 45,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xa1208f35cb0618ede317",
@@ -5359,7 +5371,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 27,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf7b64f68097fa891d7a5",
@@ -5373,7 +5385,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 100,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x22a70abe2f0f0c638bce",
@@ -5387,7 +5399,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 120,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xaa9a881bbe277dbdbfd1",
@@ -5401,7 +5413,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 60,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x32fc5a61f9927b3f0b72",
@@ -5415,7 +5427,7 @@
     "observer": "SH Reefscapers",
     "groupSize": 195,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xcb0f5ee877253d2d5075",
@@ -5429,7 +5441,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 180,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbde92a05957764776c9a",
@@ -5443,7 +5455,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5c01d80efe6f1fce450a",
@@ -5457,7 +5469,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x533714789c256464db98",
@@ -5471,7 +5483,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x94d5d5fc7ab10bf16910",
@@ -5485,7 +5497,7 @@
     "observer": "LG Reefscapers",
     "groupSize": 25,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x6e110be39fc2028d4402",
@@ -5499,7 +5511,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 150,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xe83f9b695f0f02ccbb0c",
@@ -5513,7 +5525,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbf39c95cab2088d03116",
@@ -5527,7 +5539,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 30,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x12b98a6d809826156fbf",
@@ -5541,7 +5553,7 @@
     "observer": "Ayu Jie (Maldives Cetaceans Facebook Group)",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x76656fa74c667ed554f9",
@@ -5555,7 +5567,7 @@
     "observer": "KH Reefscapers",
     "groupSize": 225,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x7d2196188fb6a39dba66",
@@ -5569,7 +5581,7 @@
     "observer": "Finn Reefscapers",
     "groupSize": 6,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x4c2f70db683b67aed6d1",
@@ -5583,7 +5595,7 @@
     "observer": "Aahil Ibrahim (Maldives Cetaceans Facebook Group)",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xf4174876210c1dd62e6a",
@@ -5597,7 +5609,7 @@
     "observer": "Nauhabrhm",
     "groupSize": 2,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x43871b7a681401c8735c",
@@ -5611,7 +5623,7 @@
     "observer": "Olivia Forster (Maldives Cetaceans Facebook Group)",
     "groupSize": 4,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xceef73f797bc4eda1f06",
@@ -5625,7 +5637,7 @@
     "observer": "Ayu Jie (Maldives Cetaceans Facebook Group)",
     "groupSize": 6,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "xbafeb30a79c1a647d2a3",
@@ -5639,7 +5651,7 @@
     "observer": "Ayu Jie (Maldives Cetaceans Facebook Group)",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x8c0a69d9a7aeb4387ac9",
@@ -5653,7 +5665,7 @@
     "observer": "Ayu Jie (Maldives Cetaceans Facebook Group)",
     "groupSize": 10,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x97b484c95b83ef274af4",
@@ -5667,7 +5679,7 @@
     "observer": "Ayu Jie (Maldives Cetaceans Facebook Group)",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x5f94946783248b82be0e",
@@ -5681,7 +5693,7 @@
     "observer": "Ayu Jie (Maldives Cetaceans Facebook Group)",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x3e5cc4ad619b4b29c59e",
@@ -5695,7 +5707,7 @@
     "observer": "Whale Shark Reseach Program",
     "groupSize": 1,
     "behaviour": null,
-    "photoUrl": null
+    "photoUrls": []
   },
   {
     "id": "x436830ebf9f79df5647c",
@@ -5709,6 +5721,6 @@
     "observer": "Reefscapers",
     "groupSize": 22,
     "behaviour": "Seen travelling edge of the atoll",
-    "photoUrl": null
+    "photoUrls": []
   }
 ]
