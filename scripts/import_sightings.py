@@ -45,7 +45,7 @@ import re
 import sys
 import datetime as dt
 from pathlib import Path
-
+from urllib.parse import parse_qs, urlencode, urlparse
 import openpyxl
 from openpyxl.styles import Alignment, Font, PatternFill
 
@@ -88,6 +88,7 @@ COLUMN_KEYWORDS = [
     ("species", ("species",)),
     ("podsize", ("pod", "group")),
     ("verified", ("verified",)),
+      ("photo_urls", ("media",)),
     ("photo", ("photo",)),
     ("observer", ("observer",)),
 ]
@@ -229,6 +230,30 @@ def parse_pod_size(raw):
     m = re.match(r"(\d+)", s)
     return int(m.group(1)) if m else None
 
+def public_photo_urls(values):
+    urls = []
+    for value in values:
+        if not value:
+            continue
+        for candidate in re.findall(r'https://[^\s,;<>"\']+', str(value), re.I):
+            candidate = candidate.rstrip(').]}>')
+            try:
+                parsed = urlparse(candidate)
+                host = (parsed.hostname or '').lower()
+            except ValueError:
+                continue
+            if parsed.scheme.lower() != 'https' or not host:
+                continue
+            if host in ('drive.google.com', 'www.drive.google.com'):
+                match = re.match(r'^/file/d/([A-Za-z0-9_-]+)', parsed.path)
+                file_id = match.group(1) if match else parse_qs(parsed.query).get('id', [''])[0]
+                if not re.fullmatch(r'[A-Za-z0-9_-]+', file_id):
+                    continue
+                candidate = 'https://drive.google.com/thumbnail?' + urlencode({'id': file_id, 'sz': 'w1600'})
+            if candidate not in urls:
+                urls.append(candidate)
+    return urls
+
 
 def _is_bucket(sp):
     """A species.json entry that groups field-indistinguishable species
@@ -319,10 +344,19 @@ def find_header_row(ws, max_scan=10, max_col=12):
             return r
     return None
 
-
-def build_column_map(ws, header_row, max_col=12):
+def build_column_map(ws, header_row):
     colmap = {}
-    for c in range(1, max_col + 1):
+      def photo_values(r):
+        c = colmap.get("photo_urls")
+        if not c:
+            return []
+        media_cell = ws.cell(r, c)
+        values = [media_cell.value]
+        if media_cell.hyperlink and media_cell.hyperlink.target:
+            values.append(media_cell.hyperlink.target)
+        return values
+
+    for c in range(1, ws.max_column + 1):
         v = ws.cell(header_row, c).value
         if v is None:
             continue
@@ -333,7 +367,7 @@ def build_column_map(ws, header_row, max_col=12):
             if any(p in t for p in prefixes):
                 colmap[name] = c
                 break
-    if "observer" in colmap:
+      if "observer" in colmap and colmap["observer"] + 1 != colmap.get("photo_urls"):
         colmap["notes"] = colmap["observer"] + 1
     return colmap
 
@@ -357,6 +391,7 @@ def iter_raw_rows(ws, header_row, colmap):
             "species_raw": cell(r, "species"),
             "podsize_raw": cell(r, "podsize"),
             "verified_raw": cell(r, "verified"),
+                      "photo_urls_raw": photo_values(r),
             "observer_raw": cell(r, "observer"),
             "notes_raw": cell(r, "notes"),
         }
@@ -424,7 +459,7 @@ def process_row(raw, species_by_slug, aliases):
         "observer": observer or "Community observer",
         "groupSize": parse_pod_size(raw["podsize_raw"]),
         "behaviour": notes or None,
-        "photoUrl": None,
+                "photoUrls": public_photo_urls(raw["photo_urls_raw"]) if verified else [],
         "_status": "verified" if verified else "unverified",
         "_source_key_basis": source_key_basis,
         "_sheet": raw["sheet"],
@@ -460,7 +495,7 @@ def build_mirror(records):
             "observer": rec["observer"],
             "groupSize": rec["groupSize"],
             "behaviour": rec["behaviour"],
-            "photoUrl": None,
+                        "photoUrls": rec["photoUrls"],
         })
     return out
 
@@ -641,6 +676,7 @@ def supabase_upsert_sightings(base_url, service_key, records):
             "status": rec["_status"],
             "notes": rec["behaviour"],
             "observer": rec["observer"],
+                      "photo_urls": rec["photoUrls"],
         })
 
     headers["Prefer"] = "resolution=merge-duplicates"
