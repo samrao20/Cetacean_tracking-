@@ -288,7 +288,10 @@
 
     <!-- Detail list -->
     <dl id="p-details" style="padding:0.9rem 1.2rem;flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:0.8rem;"></dl>
-
+    <section id="p-submitted-photos" aria-label="Submitted sighting photos" hidden style="padding:0 1.2rem 0.7rem;flex-shrink:0;">
+      <p style="font-size:0.66rem;font-weight:600;color:#5b6b7d;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.4rem;">Submitted photos</p>
+      <div id="p-submitted-photo-list" style="display:flex;gap:0.5rem;overflow-x:auto;padding-bottom:0.25rem;"></div>
+    </section>
     <!-- CTA -->
     <div style="padding:0.6rem 1.2rem 1.1rem;flex-shrink:0;">
       <a id="p-cta" href="species.html" style="display:flex;align-items:center;justify-content:center;gap:0.35rem;padding:0.6rem;background:#0b1f33;color:white;font-size:0.78rem;font-weight:500;border-radius:0.5rem;text-decoration:none;transition:background 0.15s;" onmouseover="this.style.background='#123a55'" onmouseout="this.style.background='#0b1f33'">
@@ -548,6 +551,7 @@
             observer:         s.observer || '',
             groupSize:        s.groupSize,
             behaviour:        s.behaviour || '',
+                        photoUrls:        JSON.stringify(Array.isArray(s.photoUrls) ? s.photoUrls : []),
           },
         };
       }),
@@ -583,7 +587,7 @@
         var data = await fetchAllRows(client, function(c, from, to) {
           return c
             .from('sightings')
-            .select('id, lat, lng, atoll, count_range, sighting_date, notes, observer, species!inner(slug, common_name, scientific_name)')
+                        .select('id, lat, lng, atoll, count_range, sighting_date, notes, observer, photo_urls, species!inner(slug, common_name, scientific_name)')
             .eq('status', 'verified')
             .range(from, to);
         });
@@ -601,6 +605,7 @@
             observer:          s.observer || 'Community observer',
             groupSize:         gsMatch ? +gsMatch[0] : null,
             behaviour:         s.notes || null,
+                        photoUrls:         Array.isArray(s.photo_urls) ? s.photo_urls : [],
           };
         });
       } catch (err) {
@@ -976,6 +981,43 @@
       'linear-gradient(rgba(7,22,38,0.30), rgba(7,22,38,0.55)), ' +
       speciesPhotoLayers(p.species || '') + ', ' + color;
     document.getElementById('p-photo-label').textContent = p.speciesCommon    || '';
+    var photoSection = document.getElementById('p-submitted-photos');
+    var photoList = document.getElementById('p-submitted-photo-list');
+    photoList.innerHTML = '';
+    var submittedPhotos = [];
+    try {
+      submittedPhotos = Array.isArray(p.photoUrls) ? p.photoUrls : JSON.parse(p.photoUrls || '[]');
+    } catch (err) {
+      console.warn('Could not read submitted sighting photos:', err.message);
+    }
+    if (!Array.isArray(submittedPhotos)) submittedPhotos = [];
+    submittedPhotos.forEach(function(value, index) {
+      var photoUrl;
+      try {
+        photoUrl = new URL(value);
+      } catch (err) {
+        return;
+      }
+      if (photoUrl.protocol !== 'https:') return;
+      var link = document.createElement('a');
+      link.href = photoUrl.href;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.setAttribute('aria-label', 'Open submitted sighting photo ' + (index + 1));
+      link.style.cssText = 'display:block;flex:0 0 auto;max-width:100%;border-radius:0.45rem;overflow:hidden;background:#eef2f5;';
+      var image = document.createElement('img');
+      image.src = photoUrl.href;
+      image.alt = 'Community-submitted photo for this sighting';
+      image.loading = 'lazy';
+      image.style.cssText = 'display:block;height:8rem;width:auto;max-width:18rem;object-fit:contain;';
+      image.onerror = function() {
+        link.remove();
+        if (!photoList.children.length) photoSection.hidden = true;
+      };
+      link.appendChild(image);
+      photoList.appendChild(link);
+    });
+    photoSection.hidden = photoList.children.length === 0;
 
     var creditEl = document.getElementById('p-photo-credit');
     creditEl.textContent  = meta.photo_credit ? '© ' + meta.photo_credit : '';
