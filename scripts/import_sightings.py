@@ -346,16 +346,6 @@ def find_header_row(ws, max_scan=10, max_col=12):
 
 def build_column_map(ws, header_row):
     colmap = {}
-      def photo_values(r):
-        c = colmap.get("photo_urls")
-        if not c:
-            return []
-        media_cell = ws.cell(r, c)
-        values = [media_cell.value]
-        if media_cell.hyperlink and media_cell.hyperlink.target:
-            values.append(media_cell.hyperlink.target)
-        return values
-
     for c in range(1, ws.max_column + 1):
         v = ws.cell(header_row, c).value
         if v is None:
@@ -367,7 +357,7 @@ def build_column_map(ws, header_row):
             if any(p in t for p in prefixes):
                 colmap[name] = c
                 break
-      if "observer" in colmap and colmap["observer"] + 1 != colmap.get("photo_urls"):
+    if "observer" in colmap and colmap["observer"] + 1 != colmap.get("photo_urls"):
         colmap["notes"] = colmap["observer"] + 1
     return colmap
 
@@ -376,6 +366,16 @@ def iter_raw_rows(ws, header_row, colmap):
     def cell(r, key):
         c = colmap.get(key)
         return ws.cell(r, c).value if c else None
+
+    def photo_values(r):
+        c = colmap.get("photo_urls")
+        if not c:
+            return []
+        media_cell = ws.cell(r, c)
+        values = [media_cell.value]
+        if media_cell.hyperlink and media_cell.hyperlink.target:
+            values.append(media_cell.hyperlink.target)
+        return values
 
     for r in range(header_row + 1, ws.max_row + 1):
         atoll_val = cell(r, "atoll")
@@ -391,10 +391,12 @@ def iter_raw_rows(ws, header_row, colmap):
             "species_raw": cell(r, "species"),
             "podsize_raw": cell(r, "podsize"),
             "verified_raw": cell(r, "verified"),
-                      "photo_urls_raw": photo_values(r),
+            "photo_urls_raw": photo_values(r),
             "observer_raw": cell(r, "observer"),
             "notes_raw": cell(r, "notes"),
         }
+
+
 
 
 # ── row -> record/review ────────────────────────────────────────────────
